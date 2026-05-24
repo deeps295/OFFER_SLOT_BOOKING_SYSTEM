@@ -1,0 +1,23 @@
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+
+# IDE
+.vscode/
+.idea/
+.vs/
+*.user
+
+# Environment
+.env
+.env.local
+*.Development.json
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
